@@ -19,10 +19,10 @@
     .label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 500; letter-spacing: 1.3px; fill: #71717A; }
     .label-ink { fill: #111111; }
     .label-sub { fill: #52525B; }
-    .on-curtain { fill: #A1A1AA; }
-    .on-curtain-ink { fill: #FAFAFA; }
-    .counter-label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 500; letter-spacing: 1.3px; fill: #A1A1AA; }
-    .digit, .percent { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 128px; font-weight: 600; fill: #FAFAFA; }
+    .on-curtain { fill: #111111; }
+    .on-curtain-ink { fill: #111111; }
+    .counter-label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 500; letter-spacing: 1.3px; fill: #111111; }
+    .digit, .percent { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 128px; font-weight: 600; fill: #111111; }
     .digit { text-anchor: middle; }
     .percent { text-anchor: start; }
 
@@ -69,7 +69,7 @@
   </defs>
 
   <!-- Canvas -->
-  <rect x="0" y="0" width="960" height="540" fill="#FAFAFA" />
+  <rect x="0" y="0" width="960" height="540" fill="#FFFFFF" />
 
   <!-- Hero (finished state is the default; motion lives in the media query) -->
   <g class="hero">
@@ -125,10 +125,12 @@
   <!-- Preloader: hidden by default, plays once under prefers-reduced-motion: no-preference -->
   <g class="preloader">
     <g class="curtain-left">
-      <rect x="0" y="0" width="480" height="540" fill="#111111" />
+      <rect x="0" y="0" width="480" height="540" fill="#FFFFFF" />
+      <rect x="479" y="0" width="1" height="540" fill="#D1D9E0" />
     </g>
     <g class="curtain-right">
-      <rect x="480" y="0" width="480" height="540" fill="#111111" />
+      <rect x="480" y="0" width="480" height="540" fill="#FFFFFF" />
+      <rect x="480" y="0" width="1" height="540" fill="#D1D9E0" />
     </g>
 
     <g class="loading-ui">
@@ -261,11 +263,11 @@
       </g>
       <text x="276" y="318" class="percent">%</text>
 
-      <rect x="48" y="448" width="864" height="1" fill="#FAFAFA" fill-opacity="0.18" />
+      <rect x="48" y="448" width="864" height="1" fill="#111111" fill-opacity="0.18" />
       <rect x="48" y="444" width="1" height="9" fill="#71717A" />
       <rect x="911" y="444" width="1" height="9" fill="#71717A" />
       <g class="progress-bar">
-        <rect x="48" y="448" width="864" height="1" fill="#FAFAFA" />
+        <rect x="48" y="448" width="864" height="1" fill="#111111" />
       </g>
     </g>
   </g>
