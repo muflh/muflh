@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="262" viewBox="0 0 880 262" role="img" aria-labelledby="feat-title feat-desc">
+  <title id="feat-title">Terjocore live project</title>
+  <desc id="feat-desc">Bilingual community platform with light/dark mode, Neo-brutalism UI, and interactive scratch-to-reveal mascot animation. Stack: React, Laravel, MySQL, Vercel.</desc>
+  <defs>
+    <clipPath id="feat-clip">
+      <rect x="10" y="10" width="852" height="234" rx="6" />
+    </clipPath>
+    <clipPath id="scratch-clip">
+      <rect x="498" y="42" width="320" height="122" rx="4" />
+    </clipPath>
+    <pattern id="foil-stripes-light" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="16" height="16" fill="#24343A" />
+      <rect width="6" height="16" fill="#32464D" />
+    </pattern>
+  </defs>
+
+  <style>
+    .kicker { font-family: 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 11px; font-weight: 700; fill: #0E5A52; letter-spacing: 0.6px; }
+    .proj-title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 40px; font-weight: 800; letter-spacing: -1.2px; fill: #131E22; }
+    .proj-copy { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: 500; fill: #3B4D54; }
+    .tag-label { font-family: 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 11.5px; font-weight: 700; fill: #131E22; }
+    .cta-label { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 800; fill: #131E22; }
+    .mini-lbl { font-family: 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 11px; font-weight: 700; fill: #3B4D54; }
+
+    .foil-mask { transform: translateX(244px); }
+    .lang-thumb { transform: translateX(0px); }
+    .theme-thumb { transform: translateX(0px); }
+    .mascot-bounce { transform: translateY(0px); }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .foil-mask {
+        animation: scratchReveal 7s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+      }
+      .lang-thumb {
+        animation: switchToggle 5.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      .theme-thumb {
+        animation: switchToggle 5.2s cubic-bezier(0.22, 1, 0.36, 1) -2.6s infinite;
+      }
+      .mascot-bounce {
+        animation: mascotBob 3.6s ease-in-out infinite;
+      }
+    }
+
+    @keyframes scratchReveal {
+      0%, 14% { transform: translateX(244px); }
+      44%, 66% { transform: translateX(332px); }
+      82%, 94% { transform: translateX(132px); }
+      100% { transform: translateX(244px); }
+    }
+    @keyframes switchToggle {
+      0%, 38% { transform: translateX(0px); }
+      50%, 88% { transform: translateX(46px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes mascotBob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+  </style>
+
+  <!-- Neo-brutalist offset shadow -->
+  <rect x="18" y="18" width="852" height="234" rx="6" fill="#131E22" />
+  <!-- Main card clipped cleanly to rounded corners -->
+  <g clip-path="url(#feat-clip)">
+    <rect x="10" y="10" width="852" height="234" rx="6" fill="#F5F6F4" />
+
+    <!-- Right showcase stage background -->
+    <rect x="466" y="10" width="396" height="234" fill="#EAECE8" />
+    <rect x="466" y="10" width="8" height="234" fill="#0E5A52" />
+    <line x1="466" y1="10" x2="466" y2="244" stroke="#131E22" stroke-width="2" />
+  </g>
+  <rect x="10" y="10" width="852" height="234" rx="6" fill="none" stroke="#131E22" stroke-width="2.4" />
+
+  <!-- Left column: Real Terjocore details -->
+  <text x="42" y="48" class="kicker">LIVE PROJECT</text>
+  <text x="42" y="92" class="proj-title">Terjocore</text>
+  <text x="42" y="122" class="proj-copy">Bilingual community platform with light/dark mode,</text>
+  <text x="42" y="142" class="proj-copy">Neo-brutalism UI, and scratch-to-reveal mascot animation.</text>
+
+  <!-- Crisp stack tags -->
+  <rect x="42" y="160" width="58" height="24" rx="2" fill="#FFFFFF" stroke="#131E22" stroke-width="1.4" />
+  <text x="71" y="176" text-anchor="middle" class="tag-label">React</text>
+  <rect x="108" y="160" width="70" height="24" rx="2" fill="#FFFFFF" stroke="#131E22" stroke-width="1.4" />
+  <text x="143" y="176" text-anchor="middle" class="tag-label">Laravel</text>
+  <rect x="186" y="160" width="58" height="24" rx="2" fill="#FFFFFF" stroke="#131E22" stroke-width="1.4" />
+  <text x="215" y="176" text-anchor="middle" class="tag-label">MySQL</text>
+  <rect x="252" y="160" width="62" height="24" rx="2" fill="#FFFFFF" stroke="#131E22" stroke-width="1.4" />
+  <text x="283" y="176" text-anchor="middle" class="tag-label">Vercel</text>
+
+  <!-- Single primary action button (with directional arrow because it opens external live site) -->
+  <rect x="45" y="201" width="194" height="30" rx="3" fill="#131E22" />
+  <rect x="42" y="198" width="194" height="30" rx="3" fill="#E8A317" stroke="#131E22" stroke-width="1.8" />
+  <text x="139" y="217.5" text-anchor="middle" class="cta-label">Visit terjo.vercel.app ↗</text>
+
+  <!-- Right column: Feature motif visualization (NOT a fake screenshot) -->
+  <text x="498" y="32" class="mini-lbl">INTERACTION MOTIF: SCRATCH-TO-REVEAL</text>
+
+  <!-- Card shadow behind scratch panel -->
+  <rect x="502" y="46" width="320" height="122" rx="4" fill="#131E22" />
+
+  <!-- Scratch panel clipped area -->
+  <g clip-path="url(#scratch-clip)">
+    <!-- Revealed vibrant Neo-brutalist mascot badge underneath -->
+    <rect x="498" y="42" width="320" height="122" fill="#E8A317" />
+    <!-- Geometric sunburst lines -->
+    <line x1="576" y1="42" x2="576" y2="164" stroke="#131E22" stroke-width="1.5" opacity="0.2" />
+    <line x1="498" y1="103" x2="818" y2="103" stroke="#131E22" stroke-width="1.5" opacity="0.2" />
+    <!-- Minimal geometric mascot mark -->
+    <g class="mascot-bounce">
+      <rect x="518" y="65" width="74" height="74" rx="14" fill="#0E5A52" stroke="#131E22" stroke-width="3" />
+      <circle cx="542" cy="95" r="5.5" fill="#F5F6F4" stroke="#131E22" stroke-width="2" />
+      <circle cx="568" cy="95" r="5.5" fill="#F5F6F4" stroke="#131E22" stroke-width="2" />
+      <path d="M 541 115 Q 555 126 569 115" fill="none" stroke="#F5F6F4" stroke-width="3.4" stroke-linecap="round" />
+    </g>
+    <text x="606" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#131E22">NEO-UI</text>
+    <text x="606" y="117" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#131E22">MASCOT REVEAL</text>
+
+    <!-- Sliding metallic scratch foil layer -->
+    <g class="foil-mask">
+      <rect x="498" y="42" width="320" height="122" fill="url(#foil-stripes-light)" />
+      <line x1="498" y1="42" x2="498" y2="164" stroke="#131E22" stroke-width="4" />
+      <text x="537" y="107" text-anchor="middle" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#EEF3F2">FOIL</text>
+    </g>
+  </g>
+  <rect x="498" y="42" width="320" height="122" rx="4" fill="none" stroke="#131E22" stroke-width="2.2" />
+
+  <!-- Animated dual feature toggles representing bilingual + light/dark mode -->
+  <text x="498" y="191" class="mini-lbl">BILINGUAL</text>
+  <rect x="498" y="199" width="96" height="30" rx="3" fill="#FFFFFF" stroke="#131E22" stroke-width="1.8" />
+  <text x="523" y="218" text-anchor="middle" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#131E22">ID</text>
+  <text x="569" y="218" text-anchor="middle" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="800" fill="#131E22">EN</text>
+  <g class="lang-thumb">
+    <rect x="501" y="202" width="44" height="24" rx="2" fill="none" stroke="#0E5A52" stroke-width="2.6" />
+    <rect x="507" y="222" width="32" height="3" rx="1" fill="#E8A317" />
+  </g>
+
+  <text x="646" y="191" class="mini-lbl">THEME MODE</text>
+  <rect x="646" y="199" width="96" height="30" rx="3" fill="#FFFFFF" stroke="#131E22" stroke-width="1.8" />
+  <circle cx="671" cy="214" r="5" fill="none" stroke="#131E22" stroke-width="1.8" />
+  <line x1="671" y1="205.5" x2="671" y2="207.5" stroke="#131E22" stroke-width="1.6" stroke-linecap="round" />
+  <line x1="671" y1="220.5" x2="671" y2="222.5" stroke="#131E22" stroke-width="1.6" stroke-linecap="round" />
+  <line x1="662.5" y1="214" x2="664.5" y2="214" stroke="#131E22" stroke-width="1.6" stroke-linecap="round" />
+  <line x1="677.5" y1="214" x2="679.5" y2="214" stroke="#131E22" stroke-width="1.6" stroke-linecap="round" />
+  <path d="M 716.5 208.5 A 5.5 5.5 0 1 0 721.5 217.5 A 4.3 4.3 0 1 1 716.5 208.5 Z" fill="#131E22" />
+  <g class="theme-thumb">
+    <rect x="649" y="202" width="44" height="24" rx="2" fill="none" stroke="#E8A317" stroke-width="2.6" />
+  </g>
+</svg>

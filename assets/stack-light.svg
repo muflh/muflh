@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="278" viewBox="0 0 880 278" role="img" aria-labelledby="stack-title stack-desc">
+  <title id="stack-title">Technical stack flow</title>
+  <desc id="stack-desc">Interface and Motion: HTML5, React, Vite, Tailwind CSS, Inertia.js, GSAP, Motion, Lenis, Three.js, Leaflet. Backend and Data: Laravel, MySQL, Supabase. Hosting: Vercel.</desc>
+
+  <style>
+    .heading { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 800; fill: #131E22; }
+    .lane-head { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #131E22; }
+    .lane-sub { font-family: 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 11px; font-weight: 600; fill: #3B4D54; }
+    .chip-label { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 12.5px; font-weight: 700; fill: #131E22; }
+    .host-title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #131E22; }
+    .host-sub { font-family: 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 11px; font-weight: 600; fill: #3B4D54; }
+
+    .flow-packet { stroke-dasharray: 14 34; stroke-dashoffset: 0; opacity: 1; }
+    .st-1, .st-2, .st-3, .st-4, .st-5 { opacity: 1; transform: translateY(0px); }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .flow-packet {
+        animation: flowMove 2.4s linear infinite;
+      }
+      .flow-packet-b {
+        animation: flowMove 2.4s linear -0.8s infinite;
+      }
+      .st-1 { animation: chipSettle 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.02s both; }
+      .st-2 { animation: chipSettle 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.06s both; }
+      .st-3 { animation: chipSettle 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.10s both; }
+      .st-4 { animation: chipSettle 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both; }
+      .st-5 { animation: chipSettle 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both; }
+      .vercel-tri {
+        transform-origin: 787px 148px;
+        animation: gentleLift 4.8s ease-in-out infinite;
+      }
+    }
+
+    @keyframes flowMove {
+      from { stroke-dashoffset: 48; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes chipSettle {
+      from { opacity: 0.72; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes gentleLift {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+  </style>
+
+  <!-- Outer subtle frame container -->
+  <rect x="10" y="10" width="860" height="258" rx="6" fill="#F5F6F4" stroke="#131E22" stroke-width="1.8" />
+
+  <!-- Top title row -->
+  <text x="28" y="38" class="heading">How the stack connects</text>
+  <text x="852" y="38" text-anchor="end" class="lane-sub">INTERFACE  ·  DATA  ·  HOSTING</text>
+  <line x1="28" y1="50" x2="852" y2="50" stroke="#BAC4C2" stroke-width="1.4" />
+
+  <!-- Connectors behind lanes -->
+  <!-- Lane 1 -> Lane 2 -->
+  <path d="M 418 118 L 468 118" fill="none" stroke="#BAC4C2" stroke-width="2" />
+  <path d="M 418 162 L 468 162" fill="none" stroke="#BAC4C2" stroke-width="2" />
+  <path d="M 418 206 L 468 206" fill="none" stroke="#BAC4C2" stroke-width="2" />
+  <path d="M 418 118 L 468 118" fill="none" stroke="#0E5A52" stroke-width="2.6" stroke-linecap="round" class="flow-packet" />
+  <path d="M 418 162 L 468 162" fill="none" stroke="#E8A317" stroke-width="2.6" stroke-linecap="round" class="flow-packet flow-packet-b" />
+  <path d="M 418 206 L 468 206" fill="none" stroke="#0E5A52" stroke-width="2.6" stroke-linecap="round" class="flow-packet" />
+
+  <!-- Lane 2 -> Lane 3 -->
+  <path d="M 678 162 L 722 162" fill="none" stroke="#BAC4C2" stroke-width="2" />
+  <path d="M 678 162 L 722 162" fill="none" stroke="#E8A317" stroke-width="2.6" stroke-linecap="round" class="flow-packet" />
+
+  <!-- Lane 1: Interface & Motion (widest, primary focus) -->
+  <rect x="28" y="64" width="390" height="184" rx="4" fill="#EAECE8" stroke="#131E22" stroke-width="1.8" />
+  <rect x="28" y="64" width="390" height="26" rx="3" fill="#0E5A52" stroke="#131E22" stroke-width="1.8" />
+  <text x="42" y="81.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#F5F6F4">Interface &amp; motion</text>
+  <text x="404" y="81" text-anchor="end" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#F5F6F4">UI + ANIMATION</text>
+  
+    <g class="st-1">
+      <rect x="42" y="99" width="76" height="32" rx="3" fill="#FFFFFF" stroke="#131E22" stroke-width="1.5" />
+      
+      <text x="80.0" y="119.5" text-anchor="middle" class="chip-label">HTML5</text>
+    </g>
+    <g class="st-2">
+      <rect x="126" y="99" width="74" height="32" rx="3" fill="#FFFFFF" stroke="#131E22" stroke-width="1.5" />
+      
+      <text x="163.0" y="119.5" text-anchor="middle" class="chip-label">React</text>
+    </g>
+    <g class="st-3">
+      <rect x="208" y="99" width="64" height="32" rx="3" fill="#FFFFFF" stroke="#131E22" stroke-width="1.5" />
+      
+      <text x="240.0" y="119.5" text-anchor="middle" class="chip-label">Vite</text>
+    </g>
+    <g class="st-4">
+      <rect x="280" y="99" width="122" height="32" rx="3" fill="#FFFFFF" stroke="#131E22" stroke-width="1.5" />
+      
+      <text x="341.0" y="119.5" text-anchor="middle" class="chip-label">Tailwind CSS</text>
+    </g>
+    <g class="st-2">
+      <rect x="42" y="146" width="78" height="32" rx="3" fill="#FFFFFF" stroke="#131E22" stroke-width="1.5" />
+      <path d="M 52 168 C 56 160, 60 160, 63 155" fill="none" stroke="#0E5A52" stroke-width="2" stroke-linecap="round" />
+      <text x="70" y="166.5" text-anchor="start" class="chip-label">GSAP</text>
+    </g>
+    <g class="st-3">
+      <rect x="129" y="146" width="88" height="32" rx="3" fill="#FFFFFF" stroke="#131E22" stroke-width="1.5" />
+      <circle cx="144" cy="162" r="4.5" fill="none" stroke="#8A5E00" stroke-width="2" />
+      <text x="157" y="166.5" text-anchor="start" class="chip-label">Motion</text>
+    </g>
+    <g class="st-4">
+      <rect x="226" y="146" width="75" height="32" rx="3" fill="#FFFFFF" stroke="#131E22" stroke-width="1.5" />
+      <path d="M 234 165 Q 238 158, 242 162 T 249 159" fill="none" stroke="#0E5A52" stroke-width="1.8" stroke-linecap="round" />
+      <text x="254" y="166.5" text-anchor="start" class="chip-label">Lenis</text>
+    </g>
+    <g class="st-5">
+      <rect x="310" y="146" width="92" height="32" rx="3" fill="#FFFFFF" stroke="#131E22" stroke-width="1.5" />
+      <polygon points="325,155 331,159 331,166 325,170 319,166 319,159" fill="none" stroke="#131E22" stroke-width="1.6" />
+      <text x="338" y="166.5" text-anchor="start" class="chip-label">Three.js</text>
+    </g>
+    <g class="st-5">
+      <rect x="42" y="190" width="92" height="32" rx="3" fill="#FFFFFF" stroke="#131E22" stroke-width="1.5" />
+      <path d="M 57 199 C 53 199, 52 202.5, 57 209 C 62 202.5, 61 199, 57 199 Z" fill="#0E5A52" />
+      <text x="70" y="210.5" text-anchor="start" class="chip-label">Leaflet</text>
+    </g>
+    <g class="st-3">
+      <rect x="144" y="190" width="98" height="32" rx="3" fill="#FFFFFF" stroke="#131E22" stroke-width="1.5" />
+      
+      <text x="193.0" y="210.5" text-anchor="middle" class="chip-label">Inertia.js</text>
+    </g>
+
+  <!-- Tiny legend inside Lane 1 bottom right -->
+  <text x="402" y="210" text-anchor="end" class="lane-sub">3D, maps &amp; scroll</text>
+  <line x1="258" y1="206" x2="282" y2="206" stroke="#0E5A52" stroke-width="2" stroke-dasharray="4 3" />
+
+  <!-- Lane 2: Backend & Data (medium) -->
+  <rect x="468" y="64" width="210" height="184" rx="4" fill="#FFFFFF" stroke="#131E22" stroke-width="1.8" />
+  <rect x="468" y="64" width="210" height="26" rx="3" fill="#131E22" />
+  <text x="482" y="81.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#F5F6F4">Backend &amp; data</text>
+
+  <!-- Structured rows inside Lane 2 -->
+  <g class="st-2">
+    <rect x="484" y="100" width="178" height="36" rx="3" fill="#F5F6F4" stroke="#BAC4C2" stroke-width="1.4" />
+    <rect x="498" y="109" width="10" height="10" rx="1.5" fill="none" stroke="#0E5A52" stroke-width="1.8" /><rect x="502" y="113" width="10" height="10" rx="1.5" fill="#D9EAE7" stroke="#0E5A52" stroke-width="1.4" />
+    <text x="524" y="122.5" class="chip-label">Laravel</text>
+    <text x="650" y="122" text-anchor="end" class="lane-sub">API / MVC</text>
+  </g>
+  <g class="st-3">
+    <rect x="484" y="144" width="178" height="36" rx="3" fill="#F5F6F4" stroke="#BAC4C2" stroke-width="1.4" />
+    <ellipse cx="504" cy="156" rx="7" ry="2.8" fill="none" stroke="#131E22" stroke-width="1.5" /><path d="M 497 156 L 497 166 C 497 167.8, 511 167.8, 511 166 L 511 156" fill="none" stroke="#131E22" stroke-width="1.5" />
+    <text x="524" y="166.5" class="chip-label">MySQL</text>
+    <text x="650" y="166" text-anchor="end" class="lane-sub">SQL</text>
+  </g>
+  <g class="st-4">
+    <rect x="484" y="188" width="178" height="36" rx="3" fill="#F5F6F4" stroke="#BAC4C2" stroke-width="1.4" />
+    <polygon points="504,199 511,203 511,210 504,214 497,210 497,203" fill="#0E5A52" />
+    <text x="524" y="210.5" class="chip-label">Supabase</text>
+    <text x="650" y="210" text-anchor="end" class="lane-sub">BaaS</text>
+  </g>
+
+  <!-- Lane 3: Hosting (accent anchor) -->
+  <rect x="722" y="64" width="130" height="184" rx="4" fill="#FFFFFF" stroke="#131E22" stroke-width="1.8" />
+  <rect x="722" y="64" width="130" height="26" rx="3" fill="#E8A317" stroke="#131E22" stroke-width="1.8" />
+  <text x="787" y="81.5" text-anchor="middle" class="host-title">Hosting</text>
+  <g class="vercel-tri">
+    <polygon points="787,124 812,167 762,167" fill="#131E22" />
+  </g>
+  <text x="787" y="196" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800" fill="#131E22">Vercel</text>
+  <text x="787" y="218" text-anchor="middle" class="host-sub">Live deploys</text>
+</svg>

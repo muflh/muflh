@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="114" viewBox="0 0 880 114" role="img" aria-labelledby="foot-title">
+  <title id="foot-title">Open to web project collaborations and websites for local businesses</title>
+  <defs>
+    <clipPath id="foot-clip">
+      <rect x="10" y="10" width="852" height="90" rx="6" />
+    </clipPath>
+  </defs>
+  <style>
+    .foot-main { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #EEF3F2; }
+    .foot-sub { font-family: 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 11.5px; font-weight: 600; fill: #A8B9BD; }
+    .monogram { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 24px; font-weight: 800; fill: #131E22; }
+    .wave-1 { transform: translateX(0px); }
+    .wave-2 { transform: translateX(0px); }
+    @media (prefers-reduced-motion: no-preference) {
+      .wave-1 { animation: waveDrift1 14s linear infinite; }
+      .wave-2 { animation: waveDrift2 20s linear infinite; }
+    }
+    @keyframes waveDrift1 {
+      from { transform: translateX(0px); }
+      to { transform: translateX(-220px); }
+    }
+    @keyframes waveDrift2 {
+      from { transform: translateX(-220px); }
+      to { transform: translateX(0px); }
+    }
+  </style>
+
+  <!-- Offset Neo-brutalist shadow -->
+  <rect x="16" y="16" width="852" height="90" rx="6" fill="#070B0E" />
+  <g clip-path="url(#foot-clip)">
+    <rect x="10" y="10" width="852" height="90" rx="6" fill="#141C21" />
+
+    <!-- Calm Tomini Bay horizon waves along bottom edge -->
+    <g class="wave-2" opacity="0.55">
+      <path d="M 0 82 Q 55 68 110 82 T 220 82 T 330 82 T 440 82 T 550 82 T 660 82 T 770 82 T 880 82 T 990 82 T 1100 82 L 1100 114 L 0 114 Z" fill="#1B4643" />
+    </g>
+    <g class="wave-1" opacity="0.28">
+      <path d="M 0 88 Q 55 76 110 88 T 220 88 T 330 88 T 440 88 T 550 88 T 660 88 T 770 88 T 880 88 T 990 88 T 1100 88 L 1100 114 L 0 114 Z" fill="#2DA396" />
+    </g>
+
+    <text x="42" y="47" class="foot-main">Open to web project collaborations and websites for local businesses (UMKM).</text>
+    <text x="42" y="69" class="foot-sub">Muh. Muflih Khalid Lapa · Gorontalo, Indonesia</text>
+
+    <!-- Monogram seal matching hero's accent identity motif -->
+    <rect x="786" y="29" width="46" height="46" rx="4" fill="#070B0E" />
+    <rect x="783" y="26" width="46" height="46" rx="4" fill="#F0B429" stroke="#EEF3F2" stroke-width="2" />
+    <text x="806" y="57.5" text-anchor="middle" class="monogram">M.</text>
+  </g>
+  <rect x="10" y="10" width="852" height="90" rx="6" fill="none" stroke="#EEF3F2" stroke-width="2.2" />
+</svg>
